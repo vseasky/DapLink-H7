@@ -1,0 +1,16 @@
+daplink h7\usb_dc_dwc2.o: ..\CherryUSB\port\dwc2\usb_dc_dwc2.c
+daplink h7\usb_dc_dwc2.o: ../CherryUSB/core/usbd_core.h
+daplink h7\usb_dc_dwc2.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\stdbool.h
+daplink h7\usb_dc_dwc2.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\string.h
+daplink h7\usb_dc_dwc2.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\stdint.h
+daplink h7\usb_dc_dwc2.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\stdlib.h
+daplink h7\usb_dc_dwc2.o: ../Core/Inc/usb_config.h
+daplink h7\usb_dc_dwc2.o: ../CherryUSB/common/usb_util.h
+daplink h7\usb_dc_dwc2.o: ../CherryUSB/common/usb_errno.h
+daplink h7\usb_dc_dwc2.o: ../CherryUSB/common/usb_def.h
+daplink h7\usb_dc_dwc2.o: ../CherryUSB/common/usb_list.h
+daplink h7\usb_dc_dwc2.o: ../CherryUSB/common/usb_mem.h
+daplink h7\usb_dc_dwc2.o: ../CherryUSB/common/usb_log.h
+daplink h7\usb_dc_dwc2.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\stdio.h
+daplink h7\usb_dc_dwc2.o: ../CherryUSB/common/usb_dc.h
+daplink h7\usb_dc_dwc2.o: ..\CherryUSB\port\dwc2\usb_dwc2_reg.h

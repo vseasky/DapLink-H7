@@ -1,0 +1,17 @@
+daplink h7\usbd_hid.o: ..\CherryUSB\class\hid\usbd_hid.c
+daplink h7\usbd_hid.o: ../CherryUSB/core/usbd_core.h
+daplink h7\usbd_hid.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\stdbool.h
+daplink h7\usbd_hid.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\string.h
+daplink h7\usbd_hid.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\stdint.h
+daplink h7\usbd_hid.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\stdlib.h
+daplink h7\usbd_hid.o: ../Core/Inc/usb_config.h
+daplink h7\usbd_hid.o: ../CherryUSB/common/usb_util.h
+daplink h7\usbd_hid.o: ../CherryUSB/common/usb_errno.h
+daplink h7\usbd_hid.o: ../CherryUSB/common/usb_def.h
+daplink h7\usbd_hid.o: ../CherryUSB/common/usb_list.h
+daplink h7\usbd_hid.o: ../CherryUSB/common/usb_mem.h
+daplink h7\usbd_hid.o: ../CherryUSB/common/usb_log.h
+daplink h7\usbd_hid.o: D:\SoftwareTools\Keil_v5\Core\ARM\ARMCC\Bin\..\include\stdio.h
+daplink h7\usbd_hid.o: ../CherryUSB/common/usb_dc.h
+daplink h7\usbd_hid.o: ..\CherryUSB\class\hid\usbd_hid.h
+daplink h7\usbd_hid.o: ..\CherryUSB\class\hid\usb_hid.h
